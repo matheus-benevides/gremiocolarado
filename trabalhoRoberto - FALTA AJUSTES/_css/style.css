@@ -1,0 +1,282 @@
+/* Resets e configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    top: 0;
+    left: 0;
+
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    transition: 0.3s ease-in-out;
+    scroll-behavior: smooth;
+}
+
+/* Formatação de Tipografia */
+h1 {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+h2 {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+h3 {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+h4 {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+p {
+    font-size: 12px;
+}
+
+/* Variaveis */
+:root {
+    --corNav: #121211;
+    --corDeFundo: #D5D3CA;
+    --corTxt: #121211;
+    --corTxtClaro: #D5D3CA;
+    --corDestaque: #CFB645;
+    --corBordas: #545419;
+    --corBtnsLinks: #E5322A;
+
+    --corCaixas: #d9d9d9;
+    --sombra: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Barra de Navegação Dos Guri */
+.nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    background: var(--corNav);
+    z-index: 2;
+}
+
+.nav-imgs {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.nav-imgs img {
+    width: 15%;
+    max-width: 75px;
+}
+
+.nav-itens {
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+}
+
+.nav-itens a {
+    display: flex;
+    color: var(--corTxtClaro);
+    text-decoration: none;
+}
+
+.nav-itens a:hover {
+    color: var(--corBtnsLinks);
+}
+
+/* Conteudo Principal */
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: var(--corDeFundo) fixed;
+}
+
+/* 1° Caixa */
+.caixa-apresentacao {
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+    margin-top: 185px;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    background: var(--corCaixas) fixed;
+    gap: 15px;
+}
+
+.caixa-apresentacao button {
+    width: 3%;
+    min-width: 120px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid var(--corBtnsLinks);
+    color: var(--corBtnsLinks);
+    cursor: pointer;
+}
+
+.caixa-apresentacao button:hover {
+    color: white;
+    background: var(--corBtnsLinks);
+}
+
+/* 2° Caixa */
+.caixa-galeria {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    width: 65%;
+    margin-top: 5%;
+    gap: 30px;
+}
+
+.caixa-galeria-img {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.caixa-galeria-img img {
+    width: 25%;
+    border-radius: 15px;
+    opacity: 0.25;
+}
+#imagem-galeria2{
+    width: 40%;
+    z-index: 1;
+    opacity: 1;
+}
+#imagem-galeria2:hover{
+    scale: 1.04;
+    cursor: pointer;
+}
+.caixa-galeria-img-btn{
+    padding: 5px 10px;
+    font-size: 20px;
+    border-radius: 50%;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.caixa-galeria-img-btn:hover{
+    background: rgba(255, 255, 255, 0.25);
+    color: var(--corBtnsLinks);
+}
+/* .caixa-galeria-row {
+    display: flex;
+    flex-direction: row;
+} */
+
+/* .caixa-galeria-btn {
+    width: 50%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+} */
+
+.caixa-galeria-btn button {
+    /* margin-left: 30px; */
+    cursor: pointer;
+    width: 3%;
+    min-width: 180px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid var(--corBtnsLinks);
+    color: var(--corBtnsLinks);
+    cursor: pointer;
+}
+
+.caixa-galeria-btn button:hover {
+    color: white;
+    background: var(--corBtnsLinks);
+}
+
+/* 3° Caixa */
+.caixa-agenda {
+    margin-top: 5%;
+    display: flex;
+    width: 65%;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.caixa-agenda-txt strong {
+    color: var(--corDestaque);
+}
+
+.caixa-agenda-btn {
+    width: 100%;
+}
+
+.caixa-agenda-btn button {
+    cursor: pointer;
+    width: 20%;
+    min-width: 180px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid var(--corBtnsLinks);
+    color: var(--corBtnsLinks);
+    cursor: pointer;
+}
+
+.caixa-agenda-btn button:hover {
+    color: white;
+    background: var(--corBtnsLinks);
+}
+
+/* Ropape */
+.caixa-rodape {
+    margin-top: 5%;
+    width: 95%;
+    padding: 35px;
+    border-radius: 20px 20px 0px 0px;
+    background: var(--corNav);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    color: var(--corTxtClaro);
+}
+
+.caixa-rodape-txt {
+    color: var(--corBordas);
+    width: 25%;
+    display: flex;
+    align-items: flex-start;
+}
+
+.caixa-rodape-txt a {
+    color: var(--corTxtClaro);
+    text-decoration: none;
+}
+
+.caixa-rodape-txt a:hover {
+    color: var(--corBtnsLinks);
+}
+
+.caixa-rodape-img {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 75%;
+}
+
+.caixa-rodape-img img {
+    width: 15%;
+}
+
+.caixa-rodape-txt {
+    display: flex;
+    flex-direction: column;
+}

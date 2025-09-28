@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gremio Colorado</title>
+
+    <!-- Css -->
+    <link rel="stylesheet" href="_css/agenda.css">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+
+    <!-- Icones Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+    <!-- Barra de Navegação -->
+    <nav class="nav">
+        <div class="nav-imgs">
+            <img src="_imgs/logo.png" alt="Logo">
+        </div>
+        <div class="nav-itens">
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="agenda.html">Agenda</a>
+        </div>
+    </nav>
+
+    <header>
+        <h2>Agenda</h2>
+    </header>
+
+    <!-- Agenda -->
+    <section class="caixa-agenda-mostrar">
+        <form action="" class="caixa-form">
+            <div class="caixa-input">
+                <label for="titulo">Título:</label>
+                <input type="text" name="titulo" id="titulo" placeholder="Digite o Título" required>
+            </div>
+            <div class="caixa-input">
+                <label for="descricao">Descrição:</label>
+                <input type="text" name="descricao" id="descricao" placeholder="Digite uma Descrição" required>
+            </div>
+            <div class="caixa-input">
+                <label for="datahora">Data e Hora:</label>
+                <input type="datetime-local" name="datahora" id="datahora" placeholder="Insira a Data e Hora" required>
+            </div>
+            <div class="caixa-input">
+                <label for="local">Local</label>
+                <input type="text" name="local" id="local" placeholder="Digite o Local" required>
+            </div>
+            <div class="caixa-btn">
+                <button id="addEvento" type="button"><h3>Adicionar Evento</h3></button>
+                <button id="limparEvento" type="button"><h3>Limpar Todos</h3></button>
+            </div>
+        </form>
+    </section>
+
+    <section class="caixa-eventos">
+        <div class="caixa-eventos-conteudo">
+            <h1>Eventos Cadastrados</h1>
+            <p id="saida"></p>
+        </div>
+    </section>
+
+    <!-- Rodape -->
+    <footer class="caixa-rodape">
+        <div class="caixa-rodape-txt">
+            <h3>Créditos:</h3>
+            <a href="">Arthur T. Carvalho</a>
+            <a href="">Josué F. Gatrerol</a>
+            <a href="">Matheus G. Benevides</a>
+            <a href="">Ruan Da Silva Gomes</a>
+        </div>
+        <div class="caixa-rodape-img">
+            <img src="_imgs/logo.png" alt="Logo">
+        </div>
+        <div class="caixa-rodape-txt2">
+            <h3> &copy; Grêmio Colorado - TDS</h3>
+        </div>
+    </footer>
+
+    <script src="_js/scripts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,249 @@
+/* Resets e configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    top: 0;
+    left: 0;
+
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    transition: 0.3s ease-in-out;
+    scroll-behavior: smooth;
+}
+
+/* Formatação de Tipografia */
+h1 {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+h2 {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+h3 {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+h4 {
+    font-weight: bold;
+    font-size: 12px;
+}
+
+p {
+    font-size: 12px;
+}
+
+/* Variaveis */
+:root {
+    --corNav: #121211;
+    --corDeFundo: #D5D3CA;
+    --corTxt: #121211;
+    --corTxtClaro: #D5D3CA;
+    --corDestaque: #CFB645;
+    --corBordas: #545419;
+    --corBtnsLinks: #E5322A;
+
+    --corCaixas: #d9d9d9;
+    --sombra: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Barra de Navegação Dos Guri */
+.nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    background: var(--corNav);
+}
+
+.nav-imgs {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.nav-imgs img {
+    width: 15%;
+    max-width: 75px;
+}
+
+.nav-itens {
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+}
+
+.nav-itens a {
+    display: flex;
+    color: var(--corTxtClaro);
+    text-decoration: none;
+}
+
+.nav-itens a:hover {
+    color: var(--corBtnsLinks);
+}
+
+/* Conteudo Principal */
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background: var(--corDeFundo) fixed;
+}
+
+header {
+    margin-top: 10%;
+}
+
+/* Cadastro */
+.caixa-agenda-mostrar {
+    display: flex;
+    width: 65%;
+    margin-top: 3%;
+    height: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    background: var(--corCaixas) fixed;
+    border: 3px solid var(--corBordas);
+}
+
+.caixa-form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 15px;
+}
+
+.caixa-input label {
+    display: block;
+}
+
+.caixa-input {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: var(--corDestaque) 0px 4px 4px;
+    padding: 10px;
+}
+
+.caixa-input input,
+.caixa-input select {
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    padding: 5px;
+    box-shadow: var(--sombra);
+}
+
+.caixa-btn {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.caixa-btn button {
+    cursor: pointer;
+    width: 20%;
+    min-width: 180px;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid var(--corBtnsLinks);
+    color: var(--corBtnsLinks);
+    cursor: pointer;
+}
+
+.caixa-btn button:hover {
+    color: white;
+    background: var(--corBtnsLinks);
+}
+
+#addEvento {
+    background: var(--corBtnsLinks);
+    color: var(--corDeFundo);
+}
+
+#addEvento:hover {
+    background: white;
+    border: 2px solid var(--corBtnsLinks);
+    color: var(--corBtnsLinks);
+}
+
+.caixa-eventos {
+    display: flex;
+    width: 65%;
+    margin-top: 3%;
+    height: auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    background: var(--corCaixas) fixed;
+    border: 3px solid var(--corBordas);
+}
+
+li {
+    padding: 15px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    list-style: none;
+    font-weight: normal;
+}
+
+h1 {
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Ropape */
+.caixa-rodape {
+    margin-top: 5%;
+    width: 95%;
+    padding: 35px;
+    border-radius: 20px 20px 0px 0px;
+    background: var(--corNav);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    color: var(--corTxtClaro);
+}
+
+.caixa-rodape-txt {
+    color: var(--corBordas);
+    width: 25%;
+    display: flex;
+    align-items: flex-start;
+}
+
+.caixa-rodape-txt a {
+    color: var(--corTxtClaro);
+    text-decoration: none;
+}
+
+.caixa-rodape-txt a:hover {
+    color: var(--corBtnsLinks);
+}
+
+.caixa-rodape-img {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 75%;
+}
+
+.caixa-rodape-img img {
+    width: 15%;
+}
+
+.caixa-rodape-txt {
+    display: flex;
+    flex-direction: column;
+}

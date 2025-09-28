@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gremio Colorado</title>
+
+    <!-- Css -->
+    <link rel="stylesheet" href="_css/style.css">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+
+    <!-- Icones Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+    <!-- Barra de Navegação -->
+    <nav class="nav">
+        <div class="nav-imgs">
+            <img src="_imgs/logo.png" alt="Logo">
+        </div>
+        <div class="nav-itens">
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="agenda.html">Agenda</a>
+        </div>
+    </nav>
+
+    <!-- Conteudo Principal -->
+    <!-- Caixa de Apresentação -->
+    <section class="caixa-apresentacao">
+        <header>
+            <h1>
+                Fique por dentro dos eventos da escola
+            </h1>
+        </header>
+        <p>
+            Festas, competições, passeios e muito mais - tudo em um só lugar. Cadastre-se e receba novidades.
+        </p>
+        <button onclick="window.location.href='cadastro.html'">
+            <h3>Cadastrar</h3>
+        </button>
+    </section>
+
+    <!-- Caixa de Galeria -->
+    <section class="caixa-galeria">
+        <header>
+            <h1>Galeria</h1>
+        </header>
+        <div class="caixa-galeria-img">
+            <img src="_imgs/galeria/img1.jpg" alt="Imagem" id="imagem-galeria1">
+            <button class="caixa-galeria-img-btn"><i class="bi bi-arrow-left"></i></button>
+            <img src="_imgs/capitao-futebol.png" alt="Imagem" id="imagem-galeria2">
+            <button class="caixa-galeria-img-btn"><i class="bi bi-arrow-right"></i></button>
+            <img src="_imgs/galeria/img2.jpg" alt="Imagem" id="imagem-galeria3">
+        </div>
+        <div class="caixa-galeria-btn">
+            <button onclick="window.location.href='galeria.html'">
+                <h3>
+                    Ver Galeria Completa
+                </h3>
+            </button>
+        </div>
+    </section>
+
+    <!-- Caixa da Agenda -->
+    <section class="caixa-agenda">
+        <header>
+            <h1>Agenda</h1>
+        </header>
+        <div class="caixa-agenda-txt">
+            <p>
+                Veja <strong>TODOS</strong> os eventos registrados e adicione um evento para que todos fiquem sabendo :D
+            </p>
+        </div>
+        <div class="caixa-agenda-btn">
+            <button onclick="window.location.href='agenda.html'">
+                <h3>Ir para a Agenda</h3>
+            </button>
+        </div>
+    </section>
+
+    <!-- Rodape -->
+    <footer class="caixa-rodape">
+        <div class="caixa-rodape-txt">
+            <h3>Créditos:</h3>
+            <a href="">Arthur T. Carvalho</a>
+            <a href="">Josué F. Gatrerol</a>
+            <a href="https://github.com/mathgb10" target="_blank">Matheus G. Benevides</a>
+            <a href="">Ruan Da Silva Gomes</a>
+        </div>
+        <div class="caixa-rodape-img">
+            <img src="_imgs/logo.png" alt="Logo">
+        </div>
+        <div class="caixa-rodape-txt2">
+            <h3> &copy; Grêmio Colorado - TDS</h3>
+        </div>
+    </footer>
+</body>
+
+</html>
